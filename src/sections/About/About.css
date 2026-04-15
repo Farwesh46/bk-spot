@@ -1,0 +1,181 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.about__title {
+  margin-bottom: 24px;
+}
+
+.about__title em {
+  font-style: italic;
+  color: var(--color-accent);
+}
+
+.about__desc {
+  margin-bottom: 0;
+}
+.about__desc strong {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.about__cta-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 36px;
+}
+
+/* Portrait card */
+.about__card-stack {
+  margin-bottom: 28px;
+}
+
+.about__portrait-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+.about__portrait-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow);
+}
+
+.about__portrait-inner {
+  padding: 40px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about__portrait-initials {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dim));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 500;
+  color: var(--color-bg);
+  margin-bottom: 16px;
+}
+
+.about__portrait-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.about__portrait-brand {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+.about__portrait-divider {
+  width: 40px;
+  height: 1px;
+  background: var(--color-border);
+  margin: 0 auto 16px;
+}
+
+.about__portrait-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.about__portrait-badge {
+  background: rgba(201, 169, 110, 0.1);
+  border-top: 1px solid rgba(201, 169, 110, 0.2);
+  padding: 12px;
+  text-align: center;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+/* Traits */
+.about__traits {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about__trait {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  transition: all var(--transition-normal);
+}
+.about__trait:hover {
+  border-color: rgba(201, 169, 110, 0.3);
+  background: var(--color-surface-2);
+}
+
+.about__trait-icon {
+  font-size: 1.2rem;
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.about__trait-title {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+.about__trait-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .about__right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+}
+
+@media (max-width: 600px) {
+  .about__right {
+    grid-template-columns: 1fr;
+  }
+  .about__cta-row {
+    flex-direction: column;
+  }
+  .about__cta-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
